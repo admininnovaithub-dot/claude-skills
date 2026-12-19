@@ -4,22 +4,24 @@ My own Claude Code skills. Independent from APBE and from every product repo.
 
 - **Skill list:** [INVENTORY.md](INVENTORY.md)
 - **Standards and rules for writing skills:** [skills/global/meta/skill-engineering/references/standards.md](skills/global/meta/skill-engineering/references/standards.md)
+- **Universal instructions for other AI tools:** [docs/UNIVERSAL-AI-WORK-TO-BRAND-INSTRUCTIONS.md](docs/UNIVERSAL-AI-WORK-TO-BRAND-INSTRUCTIONS.md)
 - **New laptop:** [docs/BOOTSTRAP.md](docs/BOOTSTRAP.md)
 
 ## Layout
 ```
-skills/global/<group>/<skill>/     installed everywhere
+skills/global/<group>/<skill>/     installed everywhere in Claude Code
 skills/domain/<domain>/<skill>/    opt-in:  install.ps1 -Domains laravel
 skills/project/<project>/<skill>/  one project: install.ps1 -Project <path> -ProjectName <project>
 scripts/   install, sync, skillctl (validate + inventory)
 templates/ SKILL.template.md
+docs/      setup and cross-tool operating instructions
 ```
 
 ## Daily use
 | Task | Windows | macOS / Linux |
 |---|---|---|
-| Pull latest + relink + verify | `scripts\sync.ps1` | `scripts/sync.sh` |
-| Relink only | `scripts\install.ps1` | `scripts/install.sh` |
+| Pull latest + relink + verify | `scripts\\sync.ps1` | `scripts/sync.sh` |
+| Relink only | `scripts\\install.ps1` | `scripts/install.sh` |
 | Check skills | `python scripts/skillctl.py validate` | same |
 | Rebuild inventory | `python scripts/skillctl.py inventory` | same |
 
