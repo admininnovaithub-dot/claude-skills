@@ -34,7 +34,7 @@ On macOS/Linux use `~/claude-skills/scripts/sync.sh`. It only fast-forwards and 
 - One project: `scripts\\install.ps1 -Project D:\\MyApp -ProjectName myapp`
 
 ## Cross-tool instructions
-For ChatGPT, Grok, Muse, Cursor, Antigravity and other tools, use [UNIVERSAL-AI-WORK-TO-BRAND-INSTRUCTIONS.md](UNIVERSAL-AI-WORK-TO-BRAND-INSTRUCTIONS.md) in that tool's persistent instructions or project rules. The Claude Code skill is installed automatically with the global skills; other tools do not automatically read this repository.
+For ChatGPT, Grok, Muse, Cursor, Antigravity and every other AI tool, give the agent the [UNIVERSAL-AGENT-ADOPTION-PROMPT.md](UNIVERSAL-AGENT-ADOPTION-PROMPT.md). It instructs the agent to fetch and read the complete [Universal AI Master Operating Instructions](UNIVERSAL-AI-WORK-TO-BRAND-INSTRUCTIONS.md), adopt them, and save them in its strongest supported persistent instruction facility. Do not assume another tool automatically reads this repository: each agent must complete and confirm its own adoption. Claude Code also receives the relevant native skill through this repository's installer.
 
 ## Repair
 - A skill is skipped as "existing unmanaged folder": a real folder with that name already exists in `~/.claude/skills`. Rename or remove it yourself, then re-run.
